@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全球AI创造力发展报告 · Global AI Creativity Reports | 卓浩AI创造 CreateWithHao</title>
+  <meta name="description" content="全球AI创造力发展报告历年年度报告与专项报告合集与下载页 · 卓浩AI创造 CreateWithHao" />
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-muted: #F4F1EC;
+      --text: #1E242B;
+      --text-secondary: #5B6470;
+      --accent: #E85D2A;
+      --accent-soft: #FDF0EB;
+      --border: #E5E0D8;
+      --radius: 14px;
+      --max-w: 1040px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 18px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .slogan {
+      font-size: 14px;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 44px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 46px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 10px;
+    }
+
+    .hero-en {
+      font-size: clamp(16px, 2.4vw, 20px);
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 640px;
+    }
+
+    /* Section */
+    .reports-section {
+      padding: 48px 0 72px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 28px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .section-note {
+      font-size: 13px;
+      color: var(--text-secondary);
+      background: var(--surface-muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: #D2CBC0;
+      box-shadow: 0 8px 24px rgba(30, 36, 43, 0.05);
+    }
+
+    .card-archive {
+      background: var(--surface-muted);
+      border-style: dashed;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    .card-archive .card-tag {
+      color: var(--text-secondary);
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.38;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-placeholder {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--text-secondary);
+      cursor: default;
+    }
+
+    .btn-placeholder.primary {
+      border-color: rgba(232, 93, 42, 0.28);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 44px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 720px) {
+      .hero { padding: 44px 0 34px; }
+      .reports-section { padding: 36px 0 56px; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .card { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>卓浩AI创造 · CreateWithHao</span>
+      </div>
+      <p class="slogan">工具会过时，AI创造力有复利。</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-eyebrow">Global AI Creativity Reports · Archive</div>
+      <h1>全球AI创造力发展报告</h1>
+      <p class="hero-en">Global AI Creativity Reports</p>
+      <p class="hero-subtitle">历年年度报告与专项报告合集 · 持续更新（当前为页面占位版，报告下载链接将于近期陆续补充）。</p>
+    </section>
+
+    <section class="reports-section" aria-labelledby="reports-heading">
+      <div class="section-head">
+        <h2 id="reports-heading" class="section-title">报告合集与下载入口</h2>
+        <span class="section-note">占位展示 · 待后续编辑补充正式链接</span>
+      </div>
+
+      <div class="cards-grid">
+        <!-- 占位卡片 1：2026 年度报告（待补充 PDF / 精选导图链接） -->
+        <article class="card">
+          <div>
+            <span class="card-tag">2026 年度报告</span>
+            <h3 class="card-title">《全球AI创造力发展报告2026》</h3>
+            <p class="card-desc">PDF 完整版与精选导图下载位已预留，正式发布后可直接在此替换为下载链接。</p>
+          </div>
+          <div class="card-actions">
+            <span class="btn-placeholder primary" aria-disabled="true">PDF 完整版 · 即将上线 / 待补充链接</span>
+            <span class="btn-placeholder" aria-disabled="true">精选导图 · 待补充链接</span>
+          </div>
+        </article>
+
+        <!-- 占位卡片 2：2026 AI+教育专项（待补充链接） -->
+        <article class="card">
+          <div>
+            <span class="card-tag">2026 AI+教育专项</span>
+            <h3 class="card-title">《全球AI创造力发展报告2026：AI+教育专项》</h3>
+            <p class="card-desc">聚焦 AI 时代的教育创新与创造力培养实践，下载与在线阅读入口预留中。</p>
+          </div>
+          <div class="card-actions">
+            <span class="btn-placeholder primary" aria-disabled="true">专项报告 · 待补充链接</span>
+          </div>
+        </article>
+
+        <!-- 占位卡片 3：2025 年度报告（待补充链接） -->
+        <article class="card">
+          <div>
+            <span class="card-tag">2025 年度报告</span>
+            <h3 class="card-title">《全球AI创造力发展报告2025》</h3>
+            <p class="card-desc">2025 年度报告归档与下载入口预留位，后续补充历史版本下载链接。</p>
+          </div>
+          <div class="card-actions">
+            <span class="btn-placeholder primary" aria-disabled="true">年度报告 · 待补充链接</span>
+          </div>
+        </article>
+
+        <!-- 占位卡片 4：往期报告归档（预留卡片位，方便后续扩展） -->
+        <article class="card card-archive">
+          <div>
+            <span class="card-tag">往期报告归档</span>
+            <h3 class="card-title">更多历年报告与专题资料</h3>
+            <p class="card-desc">预留卡片位，方便后续持续扩展更多年份报告、专题研究及衍生资料归档。</p>
+          </div>
+          <div class="card-actions">
+            <span class="btn-placeholder" aria-disabled="true">持续扩展 · 预留位置</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© CreateWithHao · 吴卓浩 (Zhuohao Wu)</div>
+      <div class="footer-links">
+        <a href="https://createwithhao.com" target="_blank" rel="noopener noreferrer">createwithhao.com</a>
+        <span>|</span>
+        <a href="mailto:CreateWithHao@outlook.com">CreateWithHao@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
